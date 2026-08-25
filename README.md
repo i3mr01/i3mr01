@@ -46,13 +46,6 @@ I founded **Archtek** in 2025 and lead every engagement myself — discovery, ar
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 
-### Selected Work
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **[Project name](https://github.com/i3mr01/repo)** | One line — the problem, and who uses it. | Next.js · Supabase · Stripe |
-| **[Project name](https://github.com/i3mr01/repo)** | One line — the problem, and who uses it. | .NET 8 · WinUI 3 · SignalR |
-| **[Project name](https://github.com/i3mr01/repo)** | One line — the problem, and who uses it. | React · Node · PostgreSQL |
 
 <div align="center">
 
