@@ -4,8 +4,8 @@
 
 ### Founder & CEO @ Archtek · Software Engineer
 
-From architecture to launch, I specialize in custom software, SaaS, and enterprise systems.<br/>
-Cairo, Egypt → serving clients in both Egypt and Kuwait.
+Custom software, SaaS, and enterprise systems.. architecture through launch.<br/>
+Cairo, Egypt → clients across Egypt & Kuwait.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-amrkhaled.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://amrkhaled.dev)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-i3mr01-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/i3mr01)
@@ -21,9 +21,9 @@ Cairo, Egypt → serving clients in both Egypt and Kuwait.
 
 ---
 
-In 2025, I established **Archtek** and personally oversee every project phase, including discovery, architecture, engineering, and delivery. My clients span sectors such as retail, healthcare, education, real estate, logistics, and fintech. My expertise includes full-stack web development and native applications for Windows.
+I founded **Archtek** in 2026 and lead every engagement myself.. discovery, architecture, engineering, delivery.. for clients in retail, healthcare, education, real estate, logistics, and fintech. Full-stack on the web, native on Windows.
 
-I hold a **B.Sc. in Computer Science from Nile University**, where I also pursued studies in business and management, programming, achieved AWS Cloud Practitioner (CLF-C02) certification, and learned Figma UI design — I manage the business while also coding.
+**B.Sc. Computer Science @ Nile University**, alongside coursework in business & management, programming, AWS Cloud Practitioner (CLF-C02), and Figma UI design.. I run the company and write the code.
 
 ### Stack
 
