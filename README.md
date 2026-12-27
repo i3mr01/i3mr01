@@ -21,7 +21,7 @@ Cairo, Egypt → clients across Egypt & Kuwait.
 
 ---
 
-I founded **Archtek** in 2026 and lead every engagement myself.. discovery, architecture, engineering, delivery.. for clients in retail, healthcare, education, real estate, logistics, and fintech. Full-stack on the web, native on Windows.
+I founded **Archtek** in 2025 and lead every engagement myself.. discovery, architecture, engineering, delivery.. for clients in retail, healthcare, education, real estate, logistics, and fintech. Full-stack on the web, native on Windows.
 
 **B.Sc. Computer Science @ Nile University**, alongside coursework in business & management, programming, AWS Cloud Practitioner (CLF-C02), and Figma UI design.. I run the company and write the code.
 
