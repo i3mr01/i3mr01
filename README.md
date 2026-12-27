@@ -7,7 +7,7 @@
 Custom software, SaaS, and enterprise systems.. architecture through launch.<br/>
 Cairo, Egypt → clients across Egypt & Kuwait.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-amrkhaled.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://amrkhaled.dev)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-amrkhaled.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://meetamr.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-i3mr01-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/i3mr01)
 [![Email](https://img.shields.io/badge/EMAIL-let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amrkhaledahmed.contact@gmail.com)
 
